@@ -1,0 +1,362 @@
+/* Global styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+.hero-slide{
+    height: 600px;
+}
+.nav-link {
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: chartreuse;
+}
+.hero-section{
+    /* color: rgb(0, 64, 0); */
+    color: white;
+    padding-top: 20px;
+}
+.col-md-4 {
+    border-radius: 7px;
+    padding: 10px;
+    
+    /* transition: transform; */
+    /* text-wrap: wrap; */
+}
+.col-md-4:hover{
+    background-color: chartreuse;
+    color: black !important;
+    transition: background-color 1s ease-in-out;
+}
+
+.icon{
+    font-size: 4rem;
+}
+.cta-section{
+    /* background-color:green ; */
+}
+/* Footer */
+footer a {
+  text-decoration: none;
+  transition: color 0.3s;
+}
+footer a:hover {
+  color:chartreuse;
+}
+/* =========================
+   Global Styles
+========================= */
+
+
+h1, h2, h3, h5, h6 {
+    font-weight: 700;
+    color: chartreuse; /* bright green headings */
+}
+
+/* =========================
+   Page Header
+========================= */
+.page-header {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0,0,0,0.7)), 
+                url('../img/slide3.jpg') center/cover no-repeat;
+    padding: 120px 0;
+    border-bottom: 2px solid #7fff00;
+    height: 100vh;
+    /* text-align: center; */
+    place-content: center;
+}
+
+.page-header h1 {
+    font-size: 6rem;
+   
+}
+
+.page-header p {
+    color: #eee;
+}
+
+/* =========================
+   Section Titles
+========================= */
+.section-title {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    width: 60px;
+    height: 3px;
+    background-color:chartreuse;
+}
+.py-5{
+    background-image: linear-gradient();
+}
+
+/* =========================
+   About Section
+========================= */
+.about-image img {
+    transition: transform 0.4s ease;
+}
+
+.about-image img:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   Mission, Vision, Values
+========================= */
+.value-card {
+    background: rgba(0,0,0,0.45);
+    padding: 30px;
+    border-radius: 15px;
+    transition: all 0.4s ease;
+}
+.section-title{
+    color: rgba(0,0,0,0.45);
+    font-size: 4rem;
+}
+
+.value-card:hover {
+    background: #00c853;
+    color: #111;
+    transform: translateY(-8px);
+}
+
+.value-card i {
+    font-size: 2.5rem;
+    color: #00c853;
+    transition: color 0.3s ease;
+}
+
+.value-card:hover i,p {
+    color:black;
+}
+
+.value-card h4 {
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+/* =========================
+   Team Section
+========================= */
+.team-card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+    transition: all 0.4s ease;
+    border: 1px solid #222;
+}
+
+.team-card:hover {
+    background: #00c853;
+    color: #111;
+    transform: translateY(-8px);
+}
+
+.team-image img {
+    width: 120px;
+    height: 120px;
+    border: 3px solid #00c853;
+    object-fit: cover;
+    transition: border 0.3s ease;
+}
+
+.team-card:hover img {
+    border: 3px solid #111;
+}
+
+.team-card h5 {
+    color: #fff;
+    margin-top: 10px;
+}
+
+.team-card p {
+    font-size: 0.9rem;
+}
+
+.team-social a {
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.team-social a:hover {
+    color: #00e676;
+}
+
+/* =========================
+   Statistics Section
+========================= */
+.bg-primary {
+    /* background-color: #00c853 !important; override bootstrap */
+}
+
+.stat-item h2 {
+    color: #fff;
+    font-size: 2.8rem;
+}
+
+.stat-item p {
+    color: #111;
+    font-weight: 600;
+}
+
+/* =========================
+   Buttons & Links
+========================= */
+a, button {
+    transition: all 0.3s ease;
+}
+
+a:hover, button:hover {
+    opacity: 0.8;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 768px) {
+    .page-header {
+        padding: 80px 0;
+    }
+    .page-header h1 {
+        font-size: 2.2rem;
+    }
+}
+
+
+
+
+/* HERO with image + animated slashing overlay (green/black) */
+.slash-hero {
+  position: relative;
+  background: url('img/hero-bg.jpg') center/cover no-repeat; /* change path/name */
+  min-height: 75vh;                 /* ensure it shows even if empty */
+  display: flex; align-items: center; justify-content: center;
+  color: #fff;
+  overflow: hidden;                  /* hide overlay edges during animation */
+}
+
+/* Overlay that draws the slashes */
+.slash-hero::before {
+  content: "";
+  position: absolute; inset: 0;
+  pointer-events: none;
+
+  /* Layer 1: subtle darkening; Layer 2: slashing stripes */
+  background-image:
+    linear-gradient(0deg, rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    repeating-linear-gradient(-45deg,
+      rgba(121, 234, 8, 0.5) 0 14px,      /* chartreuse stripe */
+      rgba(0,0,0,0.0) 14px 28px         /* transparent gap shows image */
+    );
+
+  /* Make the stripes layer large so movement is visible */
+  background-size: 100% 100%, 200% 200%;
+  background-position: 0 0, 0 0;
+
+  /* Smooth animated “slash” motion */
+  animation: slashMove 60s linear infinite;
+  will-change: background-position;
+}
+
+/* Optional: a thin top border accent in chartreuse */
+.slash-hero::after {
+  content: "";
+  position: absolute; left: 0; right: 0; top: 0; height: 3px;
+  background: #7fff00;
+  opacity: 0.9;
+}
+
+@keyframes slashMove {
+  0%   { background-position: 0 0,      0% 0%; }
+  100% { background-position: 0 0,  200% 0%; }
+}
+
+/* Buttons/links pop nicely on dark BG */
+.btn-chartreuse {
+  background-color: #7fff00;
+   color: #000; 
+   font-weight: 700; 
+   border-radius: 999px;
+  padding: 0.75rem 1.5rem;
+   transition: transform .2s ease, box-shadow .2s ease;
+}
+.btn-chartreuse:hover { transform: translateY(-2px);
+   box-shadow: 0 8px 20px rgba(127,255,0,0.25); }
+
+/* Contact Page Styles */
+.contact-section {
+  background-color:#98a49f; /* black background */
+  color: #fff;
+}
+
+.text-chartreuse {
+  color: #7fff00;
+}
+
+.form-dark {
+  background-color: #02170470;
+  border: 1px solid #7fff00;
+  color: #fff;
+}
+
+.form-dark:focus {
+  background-color: #000;
+  border-color: #7fff00;
+  box-shadow: 0 0 10px rgba(183, 255, 0, 0.5);
+  color: #fff;
+}
+
+.contact-details p, 
+.contact-details a {
+  color: #7fff00;
+}
+
+.contact-details a:hover {
+  text-decoration: underline;
+}
+/* FAQ Page Styles */
+.faq-section {
+  background-color: #000;
+  color: #fff;
+}
+
+.accordion-button {
+  font-weight: bold;
+  border: none;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #111;
+  color: #7fff00;
+}
+
+.border-chartreuse {
+  border: 1px solid #7fff00;
+}
+
+.support-section {
+  background-color: #111;
+  color: #fff;
+}
+
+.support-section p, .support-section strong {
+  color: #7fff00;
+}

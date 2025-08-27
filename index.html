@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BusinessPro - Professional Business Solutions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top"
+        style="background: linear-gradient(to right, #0000 40%, #7fff00 );">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Business<span class="" style="color: chartreuse;">Pro <i
+                        class="bi bi-person-workspace"></i></span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="services.html">All Services</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="services.html#consulting">Consulting</a></li>
+                            <li><a class="dropdown-item" href="services.html#development">Development</a></li>
+                            <li><a class="dropdown-item" href="services.html#support">Support</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="faq.html">FAQ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section ">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators ">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="hero-slide d-flex align-items-center"
+                        style="background:linear-gradient(rgba(0, 0, 0, 0.4), rgba(0,0,0,0.7)),url(./img/slide1.jpg) ; background-size: cover; background-position: center; background-repeat: no-repeat; height: 100vh;">
+                        <div class="container">
+                            <div class="row ">
+                                <div class="col-lg-6">
+                                    <h1 class="display-3 fw-bold  mb-4">Transform Your Business Today</h1>
+                                    <p class="lead  mb-4">We provide innovative solutions that drive growth and success
+                                        for businesses of all sizes.</p>
+                                    <div class="hero-buttons">
+                                        <a href="services.html" class="btn btn-light btn-lg me-3">Our Services</a>
+                                        <a href="contact.html" class="btn btn-outline-light btn-lg">Get Started</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-slide d-flex align-items-center"
+                        style="background:linear-gradient(rgba(0, 0, 0, 0.4), rgba(0,0,0,0.7)),url(./img/slide2.jpg) ; background-size: cover; background-position: center; background-repeat: no-repeat; height: 100vh;">
+                        <div class="container">
+                            <div class="row ">
+                                <div class="col-lg-6">
+                                    <h1 class="display-3 fw-bold  mb-4">Expert Consulting Services</h1>
+                                    <p class="lead text-white mb-4">Strategic guidance from industry experts to
+                                        accelerate your business growth.</p>
+                                    <div class="hero-buttons">
+                                        <a href="about.html" class="btn btn-light btn-lg me-3">Learn More</a>
+                                        <a href="contact.html" class="btn btn-outline-light btn-lg">Contact Us</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-slide d-flex align-items-center"
+                        style=" background:linear-gradient(rgba(0, 0, 0, 0.4), rgba(0,0,0,0.7)),url(./img/slide4.jpg) ; background-size: cover; background-position: center; background-repeat: no-repeat; height: 100vh;">
+                        <div class="container">
+                            <div class="row ">
+                                <div class="col-lg-6">
+                                    <h1 class="display-3 fw-bold mb-4">24/7 Support & Solutions</h1>
+                                    <p class="lead text-white mb-4">Round-the-clock support to keep your business
+                                        running smoothly.</p>
+                                    <div class="hero-buttons">
+                                        <a href="services.html" class="btn btn-light btn-lg me-3">View Support</a>
+                                        <a href="faq.html" class="btn btn-outline-light btn-lg">FAQ</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="py-5"
+        style=" background: linear-gradient(135deg, #112301 0%, #1b2c09 100%); color: rgb(252, 231, 204); ">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title mb-4 text-light">Welcome to Business<span class=""
+                            style="color: #7fff00;">Pro <i class="bi bi-person-workspace"></i></span></h2>
+                    <p class="lead mb-5">We are a leading provider of business solutions, helping companies achieve
+                        their goals through innovative strategies and cutting-edge technology.</p>
+                </div>
+            </div>
+            <div class="row g-4 ">
+                <div class="col-md-4  p-3">
+                    <div class="feature-card text-center h-100">
+                        <div class="icon feature-icon mb-3">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+                        <h4>Growth Strategy</h4>
+                        <p class="">Strategic planning and execution to accelerate your business growth and market
+                            expansion.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 p-3">
+                    <div class="feature-card text-center h-100">
+                        <div class="icon feature-icon mb-3">
+                            <i class="bi bi-gear-fill"></i>
+                        </div>
+                        <h4>Custom Solutions</h4>
+                        <p class="">Tailored solutions designed specifically for your business needs and industry
+                            requirements.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 p-3">
+                    <div class=" feature-card text-center h-100">
+                        <div class="icon feature-icon mb-3">
+                            <i class="bi bi-headset"></i>
+                        </div>
+                        <h4>24/7 Support</h4>
+                        <p class="">Round-the-clock support to ensure your business operations run smoothly without
+                            interruption.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5 " style="background-image: linear-gradient( to bottom left,
+    green,
+    black);  color: #c2d0b6;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class=" mb-4">Ready to Transform Your Business?</h2>
+                    <p class="lead  mb-4">Join thousands of satisfied clients who have achieved success with our
+                        solutions.</p>
+                    <a href="contact.html" class="btn btn-light btn-lg me-3">Get Free Consultation</a>
+                    <a href="services.html" class="btn btn-outline-light btn-lg">View Our Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3 text-light">Business<span class="" style="color: chartreuse;">Pro <i
+                                class="bi bi-person-workspace"></i></span></h5>
+                    <p class="text-light">Delivering exceptional business solutions and driving success for companies
+                        worldwide.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-light text-decoration-none">About</a></li>
+                        <li><a href="services.html" class="text-light text-decoration-none">Services</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3">Services</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="services.html#consulting" class="text-light text-decoration-none">Business
+                                Consulting</a></li>
+                        <li><a href="services.html#development" class="text-light text-decoration-none">Web
+                                Development</a></li>
+                        <li><a href="services.html#support" class="text-light text-decoration-none">Technical
+                                Support</a></li>
+                        <li><a href="faq.html" class="text-light text-decoration-none">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3">Contact Info</h6>
+                    <ul class="list-unstyled text-light">
+                        <li><i class="bi bi-geo-alt me-2"></i>123 Business St, City, State 12345</li>
+                        <li><i class="bi bi-telephone me-2"></i>09026070511</li>
+                        <li><i class="bi bi-envelope me-2"></i>adaugouchegbu50@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class=" mb-0">&copy; 2024 BusinessPro. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class=" text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class=" text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

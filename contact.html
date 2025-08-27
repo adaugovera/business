@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top"
+        style="background: linear-gradient(to right, #0000 40%, #7fff00 );">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Business<span class="" style="color: chartreuse;">Pro <i
+                        class="bi bi-person-workspace"></i></span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="services.html">All Services</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="services.html#consulting">Consulting</a></li>
+                            <li><a class="dropdown-item" href="services.html#development">Development</a></li>
+                            <li><a class="dropdown-item" href="services.html#support">Support</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="faq.html">FAQ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact-section py-5">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Contact Form -->
+                <div class="col-lg-6">
+                    <h2 class="m-5 text-chartreuse">Get in Touch</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label text-chartreuse">Name</label>
+                            <input type="text" class="form-control form-dark" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label text-chartreuse">Email</label>
+                            <input type="email" class="form-control form-dark" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label text-chartreuse">Message</label>
+                            <textarea class="form-control form-dark" id="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-chartreuse">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Map & Contact Details -->
+                <div class="col-lg-6 pt-5">
+                    <h2 class="mb-4 text-chartreuse">Our Location</h2>
+                    <!-- Google Map Embed -->
+                    <div class="map mb-3">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.908365196686!2d7.491302815350727!3d5.47631023620943!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1042c1e9c89c123b%3A0x4f635f9ecf33e5cb!2sOwerri%2C%20Nigeria!5e0!3m2!1sen!2sng!4v1692989572000!5m2!1sen!2sng"
+                            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    <div class="contact-details">
+                        <p><strong>Address:</strong> 123 Business Street, Owerri, Nigeria</p>
+                        <p><strong>Email:</strong> info@mybusiness.com</p>
+                        <p><strong>Phone:</strong> +234 902 607 0511</p>
+                        <p>
+                            <a href="#">Facebook</a> |
+                            <a href="#">Twitter</a> |
+                            <a href="#">LinkedIn</a>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">Business<span class="" style="color: chartreuse;">Pro <i
+                                class="bi bi-person-workspace"></i></span></h5>
+                    <p class="text-light">Delivering exceptional business solutions and driving success for companies
+                        worldwide.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-light text-decoration-none">About</a></li>
+                        <li><a href="services.html" class="text-light text-decoration-none">Services</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3">Services</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="services.html#consulting" class="text-light text-decoration-none">Business
+                                Consulting</a></li>
+                        <li><a href="services.html#development" class="text-light text-decoration-none">Web
+                                Development</a></li>
+                        <li><a href="services.html#support" class="text-light text-decoration-none">Technical
+                                Support</a></li>
+                        <li><a href="faq.html" class="text-light text-decoration-none">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3">Contact Info</h6>
+                    <ul class="list-unstyled text-light">
+                        <li><i class="bi bi-geo-alt me-2"></i>123 Business St, City, State 12345</li>
+                        <li><i class="bi bi-telephone me-2"></i>09026070511</li>
+                        <li><i class="bi bi-envelope me-2"></i>adaugouchegbu50@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class=" mb-0">&copy; 2024 BusinessPro. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class=" text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class=" text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
